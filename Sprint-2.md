@@ -16,8 +16,15 @@ Não foi possível realizar a junção das telas e escolha a partir de um elemen
 
 ### Issues
 Criar tela do aluno - 3 - Maria Julia
+
 Criar tela do professor - 3 - Maria Julia
+
 Criar tela do coordenador - 3 - Maria Julia
+
 Teste tela do aluno - 2 - Péricles
+
 Teste tela do professor - 2 - Danilo
+
 Teste tela do coordenador - 2 - Maria Julia
+
+Issues no [Zenhub](https://github.com/majuhdl/sprint2/wiki/Sprint-2#workspaces/my-team-workspace-63174783c25a8921e8979b9e/board)
