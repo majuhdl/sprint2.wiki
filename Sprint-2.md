@@ -16,6 +16,8 @@ Não foi possível realizar a junção das telas e escolha a partir de um elemen
 
 ### Issues
 Criar tela do aluno - 3 - Maria Julia
-Criar tela do aluno - 3 - Maria Julia
-Criar tela do aluno - 3 - Maria Julia
-Criar tela do aluno - 3 - Maria Julia
+Criar tela do professor - 3 - Maria Julia
+Criar tela do coordenador - 3 - Maria Julia
+Teste tela do aluno - 2 - Péricles
+Teste tela do professor - 2 - Danilo
+Teste tela do coordenador - 2 - Maria Julia
